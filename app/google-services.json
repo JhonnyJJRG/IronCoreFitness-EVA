@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "384407997106",
+    "project_id": "ironcorefitness",
+    "storage_bucket": "ironcorefitness.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384407997106:android:f6a71bc97a8e3b332417ab",
+        "android_client_info": {
+          "package_name": "com.example.ironcorefitness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj6Vg3wBYtbJzBBfUEFRb8XgIJBAxq7eU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

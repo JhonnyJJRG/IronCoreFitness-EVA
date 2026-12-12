@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/nav_nosotros"
+            android:icon="@drawable/ic_nosotros"
+            android:title="Nosotros" />
+
+        <item
+            android:id="@+id/nav_planes"
+            android:icon="@drawable/ic_planes"
+            android:title="Planes" />
+
+        <item
+            android:id="@+id/nav_ejercicios"
+            android:icon="@drawable/ic_ejercicios"
+            android:title="Ejercicios" />
+
+        <item
+            android:id="@+id/nav_contactos"
+            android:icon="@drawable/ic_contactos"
+            android:title="Contactos" />
+
+        <item
+            android:id="@+id/nav_ubicanos"
+            android:icon="@drawable/ic_ubicacion"
+            android:title="Ubícanos" />
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Cerrar Sesión" />
+    </group>
+</menu>
